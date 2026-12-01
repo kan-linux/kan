@@ -96,7 +96,7 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 
 #### Living with Kan-Linux
 
-[Quick start](https://github.com/kan-linux/kan/discussions/43)
+[Quick start](https://github.com/kan-linux/kan/discussions/54)
 
 #### Limitations
 - Currently focus on x86-64 laptops, PCs and hardware
