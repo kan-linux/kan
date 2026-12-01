@@ -75,7 +75,7 @@
 
 #### Kan-Linux日常使用指南 
 
-[入口](https://github.com/kan-linux/kan/discussions/43)
+[入口](https://github.com/kan-linux/kan/discussions/54)
 
 #### 已知问题
 - 当前只运行在基于x86-64芯片的台式机与笔记本电脑
