@@ -75,15 +75,15 @@ The implementation of Kan-Linux OS is not fully open-sourced for now:
 #### Fully open-source projects in Project Kan-Linux
 
 1. Kan-Agent(based on pi,  we maintain our standalone repo):  https://github.com/kan-linux/kan-agent
-2. Hyprland(we maintain our own downstream fork):     https://github.com/kan-linux/Hyprland
-3. strata:          https://github.com/kan-linux/strata
-4. quickshell:   https://github.com/kan-linux/quickshell
-5. omarchy desktop shell(featured/current desktop shell, we maintain our own downstream fork):     https://github.com/kan-linux/omarchy
-6. screenshot(we maintain our own downstream fork): https://github.com/kan-linux/screenshot
-7. ggml-hexagon(based on llama.cpp, we maintain our own downstream fork): https://github.com/kan-linux/ggml-hexagon
-8. kernel: https://github.com/kan-linux/kernel
-9. noctalia(candidate desktop shell, already verified on Kan-Linux v0.3.3):https://github.com/kan-linux/noctalia
-10. fcitx(we maintain our own downstream fork): https://github.com/kan-linux/fcitx5
+2. Kan-Desktop-Shell(based on Omarchy desktop shell, we maintain our standalone repo):     https://github.com/kan-linux/kan-desktop-shell
+3. Hyprland(we maintain our own downstream fork):     https://github.com/kan-linux/Hyprland
+4. strata:       https://github.com/kan-linux/strata
+5. quickshell:   https://github.com/kan-linux/quickshell
+7. screenshot(we maintain our own downstream fork): https://github.com/kan-linux/screenshot
+8. ggml-hexagon(based on llama.cpp, we maintain our own downstream fork): https://github.com/kan-linux/ggml-hexagon
+9. kernel: https://github.com/kan-linux/kernel
+10. noctalia(candidate desktop shell, already verified on Kan-Linux v0.3.3):https://github.com/kan-linux/noctalia
+11. fcitx(we maintain our own downstream fork): https://github.com/kan-linux/fcitx5
 
 All of these fully open-source projects can be built and tested since Kan-Linux v0.3.3(screenshot can be built and tested since Kan-Linux v0.3.4, which will be released on Nov 28, 2026) . **Feel free to join the corresponding projects according to your expertise.**  Details can be found at [how to contribute](https://kan-linux.org/contribute.html). 
 
