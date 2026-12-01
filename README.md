@@ -84,6 +84,7 @@ The implementation of Kan-Linux OS is not fully open-sourced for now:
 9. kernel: https://github.com/kan-linux/kernel
 10. noctalia(candidate desktop shell, already verified on Kan-Linux v0.3.3):https://github.com/kan-linux/noctalia
 11. fcitx(we maintain our own downstream fork): https://github.com/kan-linux/fcitx5
+12. shirudo: https://github.com/kan-linux/shirudo
 
 All of these fully open-source projects can be built and tested since Kan-Linux v0.3.3(screenshot can be built and tested since Kan-Linux v0.3.4, which will be released on Nov 28, 2026) . **Feel free to join the corresponding projects according to your expertise.**  Details can be found at [how to contribute](https://kan-linux.org/contribute.html). 
 
