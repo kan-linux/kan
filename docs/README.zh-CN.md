@@ -53,7 +53,7 @@
 
 #### 如何参与Project Kan-Linux
 
-本项目有如下10个完全开源子项目，您可以根据自己的技术兴趣与技术专长参与.
+本项目有如下完全开源子项目，您可以根据自己的技术兴趣与技术专长参与.
 
 1. Kan-Agent(based on pi,  we maintain our standalone repo):  https://github.com/kan-linux/kan-agent
 2. Hyprland(we maintain our own downstream fork):     https://github.com/kan-linux/Hyprland
@@ -65,6 +65,8 @@
 8. kernel: https://github.com/kan-linux/kernel
 9. noctalia(candidate desktop shell, already verified on Kan-Linux v0.3.3):https://github.com/kan-linux/noctalia
 10. fcitx(we maintain our own downstream fork): https://github.com/kan-linux/fcitx5
+11. shirudo: https://github.com/kan-linux/shirudo
+12. linger(Linger is An Open-Source Personal Agent That Runs Fully on Your PC, TypeScript  + Go ): https://github.com/kantv-linux/linger
 
 
 ## 快速开始
