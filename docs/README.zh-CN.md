@@ -56,10 +56,10 @@
 本项目有如下完全开源子项目，您可以根据自己的技术兴趣与技术专长参与.
 
 1. Kan-Agent(based on pi,  we maintain our standalone repo):  https://github.com/kan-linux/kan-agent
-2. Hyprland(we maintain our own downstream fork):     https://github.com/kan-linux/Hyprland
-3. strata:          https://github.com/kan-linux/strata
-4. quickshell:   https://github.com/kan-linux/quickshell
-5. omarchy desktop shell(featured/current desktop shell, we maintain our own downstream fork):     https://github.com/kan-linux/omarchy
+2. Kan-Desktop-Shell(based on Omarchy desktop shell, we maintain our standalone repo):     https://github.com/kan-linux/kan-desktop-shell
+3. Hyprland(we maintain our own downstream fork):     https://github.com/kan-linux/Hyprland
+4. strata:       https://github.com/kan-linux/strata
+5. quickshell:   https://github.com/kan-linux/quickshell
 6. screenshot(we maintain our own downstream fork): https://github.com/kan-linux/screenshot
 7. ggml-hexagon(based on llama.cpp, we maintain our own downstream fork): https://github.com/kan-linux/ggml-hexagon
 8. kernel: https://github.com/kan-linux/kernel
